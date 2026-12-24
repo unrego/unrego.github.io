@@ -18,6 +18,13 @@
         img { max-width: 100%; height: auto; border-radius: 8px; margin: 15px 0; box-shadow: 0 4px 8px rgba(0,0,0,0.1); image-rendering: pixelated; }
         h1 { color: #ffffff; }
         p { font-size: 18px; line-height: 1.6; }
+         .floating-character { position: fixed; bottom: 10px; right: 10px; width: 124px; height: 13px; z-index: 9999; pointer-events: none; image-rendering: pixelated;
+            margin: 0;
+            border-radius: 0;
+            box-shadow: none; }
+        @media (max-width: 600px) {
+        .floating-character {width: 90px;}
+        }
     </style>
 </head>
 <body>
@@ -41,6 +48,7 @@
     <p>ладно ладно, это всё rofls, скоро сделаю нормальный сайт, а пока вот решил юзануть не по детски, надеюсбь удивил (я люблю удивлять как ты понял XDDD). как тебе? xP</p>
     
     <img src="photo5.gif" alt="Вторая картинка">
+    <img src="clippy.webp" alt="Clippy" class="floating-character">
 
 </body>
 </html>
